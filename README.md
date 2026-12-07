@@ -1,94 +1,19 @@
-# 2048-game
+# 2048
 
-A simple Python implementation of the classic 2048 puzzle game.
+A browser-playable version of the classic 2048 puzzle. The original Python/Pygame implementation remains in `2048-In-Python-main/2048-In-Python-main`.
 
-## Overview
+## Play locally
 
-This repository contains a compact, easy-to-read implementation of the 2048 game written in Python. It's intended as a learning project for understanding grid-based game logic, merging/tiling algorithms, and simple input/output handling.
-
-## Features
-- Slide and merge numbered tiles to reach the 2048 tile.
-- Minimal, readable code suitable for learning and modification.
-- Console-friendly controls (arrow keys / WASD) or Pygame-based UI if present.
-- Easy to extend with AI players, a GUI, score persistence, or tests.
-
-## Requirements
-- Python 3.8+
-- Optional: Pygame if the project uses a graphical UI
-
-If the project has external dependencies, list them in `requirements.txt` and install with:
+Open `index.html` in a browser, or serve the repository root with any static file server:
 
 ```bash
-python -m pip install -r requirements.txt
+python -m http.server 8000
 ```
 
-## Installation
+Then visit <http://localhost:8000>.
 
-1. Clone the repository:
+Use the arrow keys or WASD to move tiles. On touchscreens, swipe in the direction you want to move. The game also supports undo and saves your best score in the browser.
 
-```bash
-git clone https://github.com/PrashantRanjan-2006/2048-game.git
-cd 2048-game
-```
+## Deploy to Vercel
 
-2. (Optional) Create and activate a virtual environment:
-
-```bash
-python -m venv .venv
-# macOS / Linux
-source .venv/bin/activate
-# Windows (PowerShell)
-.venv\Scripts\Activate.ps1
-```
-
-3. Install dependencies (if any):
-
-```bash
-python -m pip install -r requirements.txt
-```
-
-## Running the game
-
-Run the project's entry point. Common entry filenames include `main.py`, `game.py`, or `run.py`. Replace below with the actual filename in this repo:
-
-```bash
-python main.py
-# or
-python3 main.py
-```
-
-Controls
-- Arrow keys or WASD to move tiles.
-- Ctrl+C to quit (console) or close the game window (GUI).
-
-## Project structure (example)
-- `main.py` — program entry point
-- `game.py` — game logic (board state, moves, merging)
-- `ui.py` — console or Pygame UI code
-- `README.md` — this file
-- `requirements.txt` — optional dependencies
-
-Adjust these entries to match the actual files in the repository.
-
-## Contributing
-Contributions are welcome. To contribute:
-
-1. Fork the repository.
-2. Create a branch for your changes: `git checkout -b feature/my-feature`
-3. Commit and push your changes: `git push origin feature/my-feature`
-4. Open a pull request describing the change.
-
-Please follow consistent formatting and include tests for new logic when possible.
-
-## Testing
-If tests exist, run them with pytest or your chosen test runner:
-
-```bash
-pytest
-```
-
-## License
-No license is included currently. A common permissive choice is the MIT License — create a `LICENSE` file if you'd like to add one.
-
-## Notes
-I updated the README with general instructions. If you'd like, I can scan the repository to detect the actual entrypoint and dependencies and update this README accordingly.
+Import this GitHub repository in Vercel and use the repository root as the project root. This is a static site and does not need a build command or output directory configuration; Vercel serves `index.html` directly.

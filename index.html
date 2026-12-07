@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f6f0e5">
+    <meta name="description" content="Play 2048, the classic tile-merging puzzle game.">
+    <title>2048 | Classic Puzzle</title>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="style.css">
+    <script src="game.js" defer></script>
+  </head>
+  <body>
+    <main class="game">
+      <header class="header">
+        <div class="heading">
+          <h1>2048</h1>
+          <p>Join the tiles, reach 2048.</p>
+        </div>
+        <div class="scores" aria-label="Game scores">
+          <div class="score-card">
+            <span class="score-label">SCORE</span>
+            <span class="score-value" id="score">0</span>
+          </div>
+          <div class="score-card best-card">
+            <span class="score-label">BEST</span>
+            <span class="score-value" id="best">0</span>
+          </div>
+        </div>
+      </header>
+
+      <nav class="actions" aria-label="Game actions">
+        <button class="button" id="new-game" type="button">New game</button>
+        <button class="button button-light" id="undo" type="button" disabled>Undo</button>
+      </nav>
+
+      <section class="board-wrap" aria-label="2048 game">
+        <div class="board" id="board" role="grid" aria-label="2048 board"></div>
+        <div class="overlay" id="overlay" hidden>
+          <div class="dialog" role="dialog" aria-modal="true" aria-labelledby="dialog-title">
+            <h2 id="dialog-title"></h2>
+            <p id="dialog-message"></p>
+            <div class="dialog-actions" id="dialog-actions"></div>
+          </div>
+        </div>
+      </section>
+
+      <footer>
+        <p><strong>How to play:</strong> Use your arrow keys or WASD to slide the tiles. Matching tiles combine into one. On a phone or tablet, swipe to move.</p>
+      </footer>
+    </main>
+  </body>
+</html>
